@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adub"
+version = "1.0.0"
+description = "Active Directory Username Builder"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+adub = "adub:main"
+
+[tool.setuptools]
+py-modules = ["adub"]
